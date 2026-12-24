@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://realbigminecraft.github.io/bigminecraft/sitemap.xml
